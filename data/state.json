@@ -3,27 +3,25 @@
   "circlek": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-04T08:37:27+00:00",
-   "fetched_at": "2026-12-04T08:37:27+00:00",
+   "last_attempt": "2026-12-04T17:58:29+00:00",
+   "fetched_at": "2026-12-04T17:58:29+00:00",
    "source_date": "2026-12-04",
    "warnings": [],
    "fuels": {
     "95": {
-     "price": 1.599,
+     "price": 1.594,
      "uniform": false,
      "addresses": [
-      "Brīvības gatve 203",
-      "Kurbada iela 8",
-      "Tvaika iela 2A"
+      "Anniņmuižas bulvāris 25a",
+      "Dzirciema iela 40"
      ]
     },
     "98": {
-     "price": 1.669,
+     "price": 1.664,
      "uniform": false,
      "addresses": [
-      "Brīvības gatve 203",
-      "Kurbada iela 8",
-      "Tvaika iela 2A"
+      "Anniņmuižas bulvāris 25a",
+      "Dzirciema iela 40"
      ]
     },
     "D": {
@@ -67,8 +65,8 @@
   "virsi": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-04T08:37:27+00:00",
-   "fetched_at": "2026-12-04T08:37:27+00:00",
+   "last_attempt": "2026-12-04T17:58:29+00:00",
+   "fetched_at": "2026-12-04T17:58:29+00:00",
    "source_date": "2026-12-02",
    "warnings": [],
    "fuels": {
@@ -103,7 +101,7 @@
   "viada": {
    "status": "error",
    "error": "цены на странице не найдены (возможно, сайт изменил вёрстку)",
-   "last_attempt": "2026-12-04T08:37:27+00:00",
+   "last_attempt": "2026-12-04T17:58:29+00:00",
    "fetched_at": "2026-11-12T02:59:09+00:00",
    "source_date": "2026-11-11",
    "warnings": [],
@@ -171,8 +169,8 @@
   "straujupite": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-04T08:37:27+00:00",
-   "fetched_at": "2026-12-04T08:37:27+00:00",
+   "last_attempt": "2026-12-04T17:58:29+00:00",
+   "fetched_at": "2026-12-04T17:58:29+00:00",
    "source_date": "2026-12-04",
    "warnings": [],
    "fuels": {
@@ -203,8 +201,8 @@
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "circlek|95|region": {
-   "price": 1.599,
-   "changed_at": "2026-12-04T08:37:27+00:00",
+   "price": 1.594,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "circlek|98|here:n9178972939": {
@@ -218,8 +216,8 @@
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "circlek|98|region": {
-   "price": 1.669,
-   "changed_at": "2026-12-04T08:37:27+00:00",
+   "price": 1.664,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "circlek|D|here:w1351651222": {
@@ -463,13 +461,13 @@
    "first_seen": "2026-10-27T15:00:47+00:00"
   },
   "circlek|95|ref": {
-   "price": 1.599,
-   "changed_at": "2026-12-04T08:37:27+00:00",
+   "price": 1.594,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-10-27T15:35:23+00:00"
   },
   "circlek|98|ref": {
-   "price": 1.669,
-   "changed_at": "2026-12-04T08:37:27+00:00",
+   "price": 1.664,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-10-27T15:35:23+00:00"
   },
   "circlek|D|ref": {
@@ -788,23 +786,23 @@
    "first_seen": "2026-11-19T13:06:47+00:00"
   },
   "circlek|95|here:n6783925802": {
-   "price": 1.731,
-   "changed_at": null,
+   "price": 1.594,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-11-24T17:44:54+00:00"
   },
   "circlek|95|here:n6788869344": {
-   "price": 1.731,
-   "changed_at": null,
+   "price": 1.594,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-11-24T17:44:54+00:00"
   },
   "circlek|98|here:n6783925802": {
-   "price": 1.801,
-   "changed_at": null,
+   "price": 1.664,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-11-24T17:44:54+00:00"
   },
   "circlek|98|here:n6788869344": {
-   "price": 1.801,
-   "changed_at": null,
+   "price": 1.664,
+   "changed_at": "2026-12-04T17:58:29+00:00",
    "first_seen": "2026-11-24T17:44:54+00:00"
   },
   "circlek|95|here:w1554270014": {
