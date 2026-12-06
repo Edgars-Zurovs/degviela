@@ -3,8 +3,8 @@
   "circlek": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T07:32:53+00:00",
-   "fetched_at": "2026-12-06T07:32:53+00:00",
+   "last_attempt": "2026-12-06T17:09:36+00:00",
+   "fetched_at": "2026-12-06T17:09:36+00:00",
    "source_date": "2026-12-04",
    "warnings": [],
    "fuels": {
@@ -65,8 +65,8 @@
   "virsi": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T07:32:53+00:00",
-   "fetched_at": "2026-12-06T07:32:53+00:00",
+   "last_attempt": "2026-12-06T17:09:36+00:00",
+   "fetched_at": "2026-12-06T17:09:36+00:00",
    "source_date": "2026-12-02",
    "warnings": [],
    "fuels": {
@@ -101,7 +101,7 @@
   "viada": {
    "status": "error",
    "error": "цены на странице не найдены (возможно, сайт изменил вёрстку)",
-   "last_attempt": "2026-12-06T07:32:53+00:00",
+   "last_attempt": "2026-12-06T17:09:36+00:00",
    "fetched_at": "2026-11-12T02:59:09+00:00",
    "source_date": "2026-11-11",
    "warnings": [],
@@ -169,8 +169,8 @@
   "straujupite": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-06T07:32:53+00:00",
-   "fetched_at": "2026-12-06T07:32:53+00:00",
+   "last_attempt": "2026-12-06T17:09:36+00:00",
+   "fetched_at": "2026-12-06T17:09:36+00:00",
    "source_date": "2026-12-05",
    "warnings": [],
    "fuels": {
