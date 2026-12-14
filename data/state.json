@@ -3,42 +3,30 @@
   "circlek": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-13T17:43:18+00:00",
-   "fetched_at": "2026-12-13T17:43:18+00:00",
-   "source_date": "2026-12-11",
+   "last_attempt": "2026-12-14T07:54:19+00:00",
+   "fetched_at": "2026-12-14T07:54:19+00:00",
+   "source_date": "2026-12-14",
    "warnings": [],
    "fuels": {
     "95": {
-     "price": 1.534,
-     "uniform": false,
-     "addresses": [
-      "Brivibas gatve 203",
-      "Kurbada iela 8"
-     ]
+     "price": 1.664,
+     "uniform": true,
+     "addresses": []
     },
     "98": {
-     "price": 1.604,
-     "uniform": false,
-     "addresses": [
-      "Brivibas gatve 203",
-      "Kurbada iela 8"
-     ]
+     "price": 1.734,
+     "uniform": true,
+     "addresses": []
     },
     "D": {
-     "price": 1.744,
-     "uniform": false,
-     "addresses": [
-      "Brivibas gatve 203",
-      "Kurbada iela 8"
-     ]
+     "price": 1.874,
+     "uniform": true,
+     "addresses": []
     },
     "DP": {
-     "price": 1.874,
-     "uniform": false,
-     "addresses": [
-      "Brivibas gatve 203",
-      "Kurbada iela 8"
-     ]
+     "price": 2.004,
+     "uniform": true,
+     "addresses": []
     },
     "XTL": {
      "price": 2.59,
@@ -52,7 +40,7 @@
      ]
     },
     "LPG": {
-     "price": 1.177,
+     "price": 1.175,
      "uniform": true,
      "addresses": []
     }
@@ -61,8 +49,8 @@
   "virsi": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-13T17:43:18+00:00",
-   "fetched_at": "2026-12-13T17:43:18+00:00",
+   "last_attempt": "2026-12-14T07:54:19+00:00",
+   "fetched_at": "2026-12-14T07:54:19+00:00",
    "source_date": "2026-12-02",
    "warnings": [],
    "fuels": {
@@ -97,7 +85,7 @@
   "viada": {
    "status": "error",
    "error": "цены на странице не найдены (возможно, сайт изменил вёрстку)",
-   "last_attempt": "2026-12-13T17:43:18+00:00",
+   "last_attempt": "2026-12-14T07:54:19+00:00",
    "fetched_at": "2026-11-12T02:59:09+00:00",
    "source_date": "2026-11-11",
    "warnings": [],
@@ -165,9 +153,9 @@
   "straujupite": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-13T17:43:18+00:00",
-   "fetched_at": "2026-12-13T17:43:18+00:00",
-   "source_date": "2026-12-13",
+   "last_attempt": "2026-12-14T07:54:19+00:00",
+   "fetched_at": "2026-12-14T07:54:19+00:00",
+   "source_date": "2026-12-14",
    "warnings": [],
    "fuels": {
     "95": {
@@ -622,28 +610,28 @@
    "first_seen": "2026-10-29T09:58:45+00:00"
   },
   "circlek|95|all": {
-   "price": 1.764,
-   "changed_at": "2026-11-16T09:44:02+00:00",
+   "price": 1.664,
+   "changed_at": "2026-12-14T07:54:19+00:00",
    "first_seen": "2026-11-02T18:22:45+00:00"
   },
   "circlek|98|all": {
-   "price": 1.834,
-   "changed_at": "2026-11-16T09:44:02+00:00",
+   "price": 1.734,
+   "changed_at": "2026-12-14T07:54:19+00:00",
    "first_seen": "2026-11-02T18:22:45+00:00"
   },
   "circlek|D|all": {
-   "price": 1.994,
-   "changed_at": "2026-11-23T09:05:45+00:00",
+   "price": 1.874,
+   "changed_at": "2026-12-14T07:54:19+00:00",
    "first_seen": "2026-11-02T18:22:45+00:00"
   },
   "circlek|DP|all": {
-   "price": 2.124,
-   "changed_at": "2026-11-23T09:05:45+00:00",
+   "price": 2.004,
+   "changed_at": "2026-12-14T07:54:19+00:00",
    "first_seen": "2026-11-02T18:22:45+00:00"
   },
   "circlek|LPG|all": {
-   "price": 1.177,
-   "changed_at": "2026-12-11T20:53:07+00:00",
+   "price": 1.175,
+   "changed_at": "2026-12-14T07:54:19+00:00",
    "first_seen": "2026-11-02T18:22:45+00:00"
   },
   "circlek|95|here:w1287950054": {
