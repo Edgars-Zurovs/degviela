@@ -3,8 +3,8 @@
   "circlek": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-14T07:54:19+00:00",
-   "fetched_at": "2026-12-14T07:54:19+00:00",
+   "last_attempt": "2026-12-15T05:07:34+00:00",
+   "fetched_at": "2026-12-15T05:07:34+00:00",
    "source_date": "2026-12-14",
    "warnings": [],
    "fuels": {
@@ -49,8 +49,8 @@
   "virsi": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-14T07:54:19+00:00",
-   "fetched_at": "2026-12-14T07:54:19+00:00",
+   "last_attempt": "2026-12-15T05:07:34+00:00",
+   "fetched_at": "2026-12-15T05:07:34+00:00",
    "source_date": "2026-12-02",
    "warnings": [],
    "fuels": {
@@ -85,7 +85,7 @@
   "viada": {
    "status": "error",
    "error": "цены на странице не найдены (возможно, сайт изменил вёрстку)",
-   "last_attempt": "2026-12-14T07:54:19+00:00",
+   "last_attempt": "2026-12-15T05:07:34+00:00",
    "fetched_at": "2026-11-12T02:59:09+00:00",
    "source_date": "2026-11-11",
    "warnings": [],
@@ -151,9 +151,9 @@
    "last_attempt": "2026-10-27T14:55:26+00:00"
   },
   "straujupite": {
-   "status": "ok",
-   "error": null,
-   "last_attempt": "2026-12-14T07:54:19+00:00",
+   "status": "error",
+   "error": "ошибка загрузки: 402 Client Error: Payment Required for url: https://www.cenometrs.lv/",
+   "last_attempt": "2026-12-15T05:07:34+00:00",
    "fetched_at": "2026-12-14T07:54:19+00:00",
    "source_date": "2026-12-14",
    "warnings": [],
