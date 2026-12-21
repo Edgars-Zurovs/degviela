@@ -3,8 +3,8 @@
   "circlek": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-20T22:24:10+00:00",
-   "fetched_at": "2026-12-20T22:24:10+00:00",
+   "last_attempt": "2026-12-21T02:04:45+00:00",
+   "fetched_at": "2026-12-21T02:04:45+00:00",
    "source_date": "2026-12-16",
    "warnings": [],
    "fuels": {
@@ -65,8 +65,8 @@
   "virsi": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-20T22:24:10+00:00",
-   "fetched_at": "2026-12-20T22:24:10+00:00",
+   "last_attempt": "2026-12-21T02:04:45+00:00",
+   "fetched_at": "2026-12-21T02:04:45+00:00",
    "source_date": "2026-12-19",
    "warnings": [],
    "fuels": {
@@ -101,7 +101,7 @@
   "viada": {
    "status": "error",
    "error": "цены на странице не найдены (возможно, сайт изменил вёрстку)",
-   "last_attempt": "2026-12-20T22:24:10+00:00",
+   "last_attempt": "2026-12-21T02:04:45+00:00",
    "fetched_at": "2026-11-12T02:59:09+00:00",
    "source_date": "2026-11-11",
    "warnings": [],
@@ -169,19 +169,19 @@
   "straujupite": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-20T22:24:10+00:00",
-   "fetched_at": "2026-12-20T22:24:10+00:00",
+   "last_attempt": "2026-12-21T02:04:45+00:00",
+   "fetched_at": "2026-12-21T02:04:45+00:00",
    "source_date": "2026-12-20",
    "warnings": [],
    "fuels": {
     "95": {
-     "price": 1.704,
+     "price": 1.454,
      "kind": "min",
      "uniform": false,
      "addresses": []
     },
     "D": {
-     "price": 1.814,
+     "price": 1.594,
      "kind": "min",
      "uniform": false,
      "addresses": []
@@ -451,13 +451,13 @@
    "first_seen": "2026-10-27T14:48:53+00:00"
   },
   "straujupite|95|all": {
-   "price": 1.704,
-   "changed_at": "2026-11-23T21:25:06+00:00",
+   "price": 1.454,
+   "changed_at": "2026-12-21T02:04:45+00:00",
    "first_seen": "2026-10-27T15:00:47+00:00"
   },
   "straujupite|D|all": {
-   "price": 1.814,
-   "changed_at": "2026-11-23T21:25:06+00:00",
+   "price": 1.594,
+   "changed_at": "2026-12-21T02:04:45+00:00",
    "first_seen": "2026-10-27T15:00:47+00:00"
   },
   "circlek|95|ref": {
