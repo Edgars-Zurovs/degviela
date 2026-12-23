@@ -3,8 +3,8 @@
   "circlek": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-23T02:20:43+00:00",
-   "fetched_at": "2026-12-23T02:20:43+00:00",
+   "last_attempt": "2026-12-23T09:59:39+00:00",
+   "fetched_at": "2026-12-23T09:59:39+00:00",
    "source_date": "2026-12-20",
    "warnings": [],
    "fuels": {
@@ -49,27 +49,27 @@
   "virsi": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-23T02:20:43+00:00",
-   "fetched_at": "2026-12-23T02:20:43+00:00",
+   "last_attempt": "2026-12-23T09:59:39+00:00",
+   "fetched_at": "2026-12-23T09:59:39+00:00",
    "source_date": "2026-12-19",
    "warnings": [],
    "fuels": {
     "D": {
-     "price": 1.817,
+     "price": 1.807,
      "uniform": false,
      "addresses": [
       "Brīvības gatve 297"
      ]
     },
     "95": {
-     "price": 1.657,
+     "price": 1.634,
      "uniform": false,
      "addresses": [
       "Brīvības gatve 297"
      ]
     },
     "98": {
-     "price": 1.727,
+     "price": 1.704,
      "uniform": false,
      "addresses": [
       "Brīvības gatve 297"
@@ -85,7 +85,7 @@
   "viada": {
    "status": "error",
    "error": "цены на странице не найдены (возможно, сайт изменил вёрстку)",
-   "last_attempt": "2026-12-23T02:20:43+00:00",
+   "last_attempt": "2026-12-23T09:59:39+00:00",
    "fetched_at": "2026-11-12T02:59:09+00:00",
    "source_date": "2026-11-11",
    "warnings": [],
@@ -153,9 +153,9 @@
   "straujupite": {
    "status": "ok",
    "error": null,
-   "last_attempt": "2026-12-23T02:20:43+00:00",
-   "fetched_at": "2026-12-23T02:20:43+00:00",
-   "source_date": "2026-12-22",
+   "last_attempt": "2026-12-23T09:59:39+00:00",
+   "fetched_at": "2026-12-23T09:59:39+00:00",
+   "source_date": "2026-12-23",
    "warnings": [],
    "fuels": {
     "95": {
@@ -260,33 +260,33 @@
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "virsi|D|here:w142028451": {
-   "price": 1.817,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.807,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "virsi|D|region": {
-   "price": 1.817,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.807,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "virsi|95|here:w142028451": {
-   "price": 1.657,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.634,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "virsi|95|region": {
-   "price": 1.657,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.634,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "virsi|98|here:w142028451": {
-   "price": 1.727,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.704,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "virsi|98|region": {
-   "price": 1.727,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.704,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T10:42:34+00:00"
   },
   "virsi|CNG|all": {
@@ -475,18 +475,18 @@
    "first_seen": "2026-10-27T15:35:23+00:00"
   },
   "virsi|D|ref": {
-   "price": 1.817,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.807,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T15:35:23+00:00"
   },
   "virsi|95|ref": {
-   "price": 1.657,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.634,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T15:35:23+00:00"
   },
   "virsi|98|ref": {
-   "price": 1.727,
-   "changed_at": "2026-12-19T14:11:00+00:00",
+   "price": 1.704,
+   "changed_at": "2026-12-23T09:59:39+00:00",
    "first_seen": "2026-10-27T15:35:23+00:00"
   },
   "viada|95|ref": {
